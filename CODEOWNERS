@@ -1,0 +1,31 @@
+# CODEOWNERS for Mergington High School Club Management System
+# This file defines who is responsible for reviewing changes to different parts of the codebase
+
+# Global owners - Principal and IT Coordinator review all changes
+* @principal-martinez @it-coordinator-chen
+
+# Frontend code - Art teacher and web design students
+/src/static/ @ms-rodriguez @web-design-team
+*.css @ms-rodriguez
+*.html @ms-rodriguez
+*.js @computer-science-teacher
+
+# Backend code - Computer Science department
+/src/app.py @computer-science-teacher @it-coordinator-chen
+/src/api/ @computer-science-teacher
+*.py @computer-science-teacher
+
+# Database - IT Coordinator only (sensitive student data)
+/database/ @it-coordinator-chen
+*.sql @it-coordinator-chen
+
+# Documentation - English department helps with writing
+/docs/ @english-dept-head
+*.md @english-dept-head
+README.md @principal-martinez @english-dept-head
+
+# Configuration files - IT Coordinator
+*.json @it-coordinator-chen
+*.yml @it-coordinator-chen
+*.yaml @it-coordinator-chen
+.env.example @it-coordinator-chen
